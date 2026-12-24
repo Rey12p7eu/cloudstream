@@ -14,7 +14,7 @@ object MainActivityScreen : Screen {
     override fun Content() {
         val activity = LocalContext.current as? Activity
 
-        // Pemberitahuan update Mirza Stream by Mirza Dev (bukan upstream):
+        // Pemberitahuan update Mirza Stream (bukan upstream):
         // cek sekali per sesi ke update.json repo kita sendiri.
         LaunchedEffect(activity) {
             if (activity != null && !PluginManager.isSafeMode()) {

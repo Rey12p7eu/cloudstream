@@ -84,7 +84,7 @@ object InAppUpdater {
 
     private suspend fun Activity.getAppUpdate(installPrerelease: Boolean): Update {
         // Pemberitahuan update upstream CloudStream dimatikan di
-        // Mirza Stream by Mirza Dev; update dicek MirzaUpdater dari repo
+        // Mirza Stream; update dicek MirzaUpdater dari repo
         // kita sendiri dan diarahkan ke Telegram.
         return Update(false, null, null, null, null)
     }

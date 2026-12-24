@@ -43,7 +43,7 @@ object GithubReleases : GithubRepository {
     )
 
     const val APK_USERNAME = "Rey12p7eu"
-    const val APK_REPOSITORY = "mirza-drama-beta"
+    const val APK_REPOSITORY = "cloudstream"
     const val APK_PRERELEASE = "pre-release"
     const val APK_CONTENT_TYPE = "application/vnd.android.package-archive"
 

@@ -101,7 +101,7 @@ object RepositoryManager {
     fun accountRepositoriesKey() =
     "${DataStoreHelper.currentAccount}/$REPOSITORIES_KEY"
     /**
-     * Built-in repositories (Mirza drama Beta). These are part of the app,
+     * Built-in repositories (Mirza Stream). These are part of the app,
      * but they are only URLs — the plugin list and all updates are still
      * fetched from the original repositories, so they stay up to date
      * whenever the originals publish a new version.

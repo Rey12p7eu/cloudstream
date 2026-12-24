@@ -25,13 +25,13 @@ import com.lagradost.cloudstream4.compose.WhiteButton
 import org.json.JSONObject
 
 /**
- * Pemberitahuan update Mirza Stream by Mirza Dev.
+ * Pemberitahuan update Mirza Stream (stabil).
  *
  * Menggantikan pemberitahuan update upstream CloudStream: versi baru dicek
- * dari update.json di repo kita sendiri (Rey12p7eu/mirza-drama-beta), dan
+ * dari update.json di repo kita sendiri (Rey12p7eu/cloudstream branch custom-dns), dan
  * tombol update membuka Telegram Mirza, bukan unduhan upstream.
  *
- * versionCode Beta adalah menit epoch saat build, jadi update.json cukup
+ * versionCode prerelease stabil adalah menit epoch saat build, jadi update.json cukup
  * diisi versionCode build terbaru yang dirilis: instalasi lama (versionCode
  * lebih kecil) akan diberi tahu, build terbaru tidak memberi tahu dirinya
  * sendiri. Setiap rilis baru, naikkan versionCode di update.json.
@@ -39,7 +39,7 @@ import org.json.JSONObject
 object MirzaUpdater {
     private const val LOG_TAG = "MirzaUpdater"
     private const val UPDATE_JSON_URL =
-        "https://raw.githubusercontent.com/Rey12p7eu/mirza-drama-beta/main/update.json"
+        "https://raw.githubusercontent.com/Rey12p7eu/cloudstream/custom-dns/update.json"
     const val TELEGRAM_URL = "https://t.me/mirzadevlop"
 
     data class MirzaUpdate(
