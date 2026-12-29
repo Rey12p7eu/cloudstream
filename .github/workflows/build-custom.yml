@@ -5,6 +5,7 @@ on:
   push:
     branches:
       - custom-dns
+      - redesign-aero-glass
 
 jobs:
   build:
