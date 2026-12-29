@@ -4,7 +4,7 @@
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:id="@+id/library_root"
-    android:background="?attr/primaryGrayBackground"
+    android:background="?attr/primaryBlackBackground"
     android:layout_width="match_parent"
     android:layout_height="match_parent">
 
@@ -22,7 +22,7 @@
         android:id="@+id/search_bar"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:background="?attr/primaryGrayBackground">
+        android:background="?attr/primaryBlackBackground">
 
         <LinearLayout
             android:layout_width="match_parent"
@@ -39,7 +39,7 @@
                 android:background="?selectableItemBackgroundBorderless"
                 android:contentDescription="@string/change_providers_img_des"
                 android:src="@drawable/ic_baseline_extension_24"
-                app:tint="?attr/textColor" />
+                app:tint="@color/colorPrimary" />
 
             <ImageView
                 android:id="@+id/library_sort"
@@ -52,12 +52,12 @@
                 android:padding="5dp"
                 android:src="@drawable/ic_baseline_sort_24"
                 android:visibility="gone"
-                app:tint="?attr/textColor"
+                app:tint="@color/colorPrimary"
                 tools:visibility="visible" />
 
             <FrameLayout
                 android:layout_width="match_parent"
-                android:layout_height="40dp"
+                android:layout_height="48dp"
                 android:layout_margin="10dp"
                 android:background="@drawable/search_background"
                 android:visibility="visible"
@@ -99,7 +99,7 @@
                     android:nextFocusRight="@id/main_search"
                     android:padding="10dp"
                     android:src="@drawable/ic_baseline_filter_list_24"
-                    app:tint="?attr/textColor" />
+                    app:tint="@color/colorPrimary" />
 
             </FrameLayout>
         </LinearLayout>
