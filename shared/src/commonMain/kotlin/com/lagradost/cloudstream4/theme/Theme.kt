@@ -95,7 +95,7 @@ private fun CloudStreamColorScheme.toMaterial3ColorScheme() = if (isLight) {
         onBackground = onBackground,
         onSurface = onBackground,
         onSurfaceVariant = onSurfaceVariant,
-        onPrimary = Color.White,
+        onPrimary = Color(0xFF06131F),
     )
 }
 
