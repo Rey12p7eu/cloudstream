@@ -226,12 +226,16 @@
     <com.google.android.material.floatingactionbutton.ExtendedFloatingActionButton
         android:id="@+id/home_api_fab"
         style="@style/ExtendedFloatingActionButton"
-        android:text="@string/home_source"
-        android:textColor="@color/primaryGrayBackground"
+        android:text=""
+        android:contentDescription="@string/home_source"
+        android:textColor="#06131F"
         android:visibility="gone"
-        app:backgroundTint="@color/colorMintGreen"
+        app:backgroundTint="@color/colorPrimary"
+        app:cornerRadius="28dp"
+        app:elevation="8dp"
         app:icon="@drawable/ic_baseline_filter_list_24"
-        app:iconTint="@color/primaryGrayBackground"
+        app:iconPadding="0dp"
+        app:iconTint="#06131F"
         tools:ignore="ContentDescription"
         tools:visibility="visible" />
 
