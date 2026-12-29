@@ -5,8 +5,8 @@
     android:id="@+id/episode_holder"
 
     android:layout_width="match_parent"
-    android:layout_height="50dp"
-    android:layout_marginBottom="5dp"
+    android:layout_height="60dp"
+    android:layout_marginBottom="8dp"
 
     android:nextFocusRight="@id/download_button"
     app:cardBackgroundColor="@color/transparent"
@@ -55,6 +55,8 @@
         android:layout_width="match_parent"
         android:layout_height="match_parent"
         android:foreground="?android:attr/selectableItemBackgroundBorderless"
+        android:background="@drawable/aero_card_bg"
+        android:paddingHorizontal="8dp"
         android:orientation="horizontal">
 
         <FrameLayout
