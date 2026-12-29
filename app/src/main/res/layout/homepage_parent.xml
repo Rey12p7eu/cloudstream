@@ -12,10 +12,10 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_marginEnd="0dp"
-        android:padding="12dp"
+        android:padding="14dp"
         tools:text="@string/continue_watching"
         app:drawableRightCompat="@drawable/ic_baseline_arrow_forward_24"
-        app:drawableTint="?attr/white"
+        app:drawableTint="@color/colorPrimary"
         android:background="?android:attr/selectableItemBackground"
         android:contentDescription="@string/home_more_info"/>
 
