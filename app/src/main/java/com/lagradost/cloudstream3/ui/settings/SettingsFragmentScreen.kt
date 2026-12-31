@@ -222,6 +222,22 @@ object SettingsFragmentScreen : Screen {
         Scaffold { _ ->
             Column(modifier = Modifier.verticalScroll(outerListState)) {
                 Spacer(modifier = Modifier.height(MaterialTheme.padding.small))
+                Row(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .padding(horizontal = MaterialTheme.padding.small, vertical = 4.dp),
+                    verticalAlignment = Alignment.CenterVertically
+                ) {
+                    IconButton(
+                        onClick = { activity?.navigate(R.id.navigation_home) }
+                    ) {
+                        Icon(
+                            painter = painterResource(R.drawable.ic_baseline_arrow_back_24),
+                            contentDescription = stringResource(R.string.go_back),
+                            tint = MaterialTheme.colorScheme.primary
+                        )
+                    }
+                }
 
                 val default = DataStoreHelper.getDefaultAccount(
                     LocalContext.current
