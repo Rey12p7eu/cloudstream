@@ -511,20 +511,8 @@ class MainActivity : AppCompatActivity(), ColorPickerDialogListener, BiometricCa
             R.id.navigation_search,
             R.id.navigation_library,
             R.id.navigation_downloads,
-            R.id.navigation_settings,
             R.id.navigation_download_child,
             R.id.navigation_download_queue,
-            R.id.navigation_subtitles,
-            R.id.navigation_chrome_subtitles,
-            R.id.navigation_settings_player,
-            R.id.navigation_settings_updates,
-            R.id.navigation_settings_ui,
-            R.id.navigation_settings_account,
-            R.id.navigation_settings_providers,
-            R.id.navigation_settings_general,
-            R.id.navigation_settings_extensions,
-            R.id.navigation_settings_plugins,
-            R.id.navigation_test_providers,
         ).contains(destination.id)
 
 
