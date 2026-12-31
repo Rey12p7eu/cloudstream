@@ -47,13 +47,13 @@ internal object CloudStreamPalette {
     val AmoledNearBlack = Color(0xFF121212)
 
     // Light
-    val LightPrimaryGrayBg = Color(0xFFF1F1F1)
-    val LightBlackBg = Color(0xFFFFFFFF)
-    val LightIconGrayBg = Color(0xFFEEEEEE)
-    val LightBoxItemBg = Color(0xFFEEEEEE)
-    val LightText = Color(0xFF202125)
-    val LightGrayText = Color(0xFF5F6267)
-    val LightIcon = Color(0xFF5F6267)
+    val LightPrimaryGrayBg = Color(0xFFE8EFFA)
+    val LightBlackBg = Color(0xFFF4F7FC)
+    val LightIconGrayBg = Color(0xFFDDE7F5)
+    val LightBoxItemBg = Color(0xFFFFFFFF)
+    val LightText = Color(0xFF0F172A)
+    val LightGrayText = Color(0xFF475569)
+    val LightIcon = Color(0xFF475569)
 
     // Dracula
     val DraculaPrimaryGrayBg = Color(0xFF414450)
