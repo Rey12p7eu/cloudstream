@@ -221,6 +221,9 @@ class SettingsFragment : BaseFragment<MainSettingsBinding>(
         }
 
         binding.apply {
+            settingsBackButton.setOnClickListener {
+                activity?.onBackPressedDispatcher?.onBackPressed()
+            }
             listOf(
                 settingsGeneral to R.id.action_navigation_global_to_navigation_settings_general,
                 settingsPlayer to R.id.action_navigation_global_to_navigation_settings_player,
