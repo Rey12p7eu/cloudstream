@@ -836,7 +836,10 @@
         <item name="textColor">#06131F</item>
         <item name="iconTint">#06131F</item>
         <item name="cornerRadius">28dp</item>
-        <item name="android:layout_margin">16dp</item>
+        <item name="android:layout_marginStart">16dp</item>
+        <item name="android:layout_marginEnd">16dp</item>
+        <item name="android:layout_marginTop">16dp</item>
+        <item name="android:layout_marginBottom">16dp</item>
         <item name="android:layout_gravity">end|bottom</item>
         <item name="textAllCaps">false</item>
         <item name="android:gravity">center</item>
