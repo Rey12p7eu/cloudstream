@@ -13,10 +13,6 @@
             android:icon="@drawable/library_icon_selector"
             android:title="Favorit" />
         <item
-            android:id="@+id/navigation_downloads"
-            android:icon="@drawable/netflix_download"
-            android:title="Riwayat" />
-        <item
             android:id="@+id/navigation_settings"
             android:icon="@drawable/settings_icon_selector"
             android:title="Pengaturan" />
